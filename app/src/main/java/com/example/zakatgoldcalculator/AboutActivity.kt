@@ -16,12 +16,14 @@ class AboutActivity : Activity() {
         val tvGithub = findViewById<TextView>(R.id.tvGithub)
         val btnBack = findViewById<Button>(R.id.btnBack)
 
+        // Open GitHub Repository
         tvGithub.setOnClickListener {
-            val url = "https://github.com/yourusername/zakat-gold-calculator"
+            val url = "https://github.com/abatrisyia22-dotcom/ZakatGoldCalculator"
             val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url))
             startActivity(intent)
         }
 
+        // Back to Main Page
         btnBack.setOnClickListener {
             finish()
         }
