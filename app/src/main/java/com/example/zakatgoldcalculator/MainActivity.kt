@@ -64,7 +64,7 @@ class MainActivity : Activity() {
                         shareIntent.type = "text/plain"
                         shareIntent.putExtra(
                             Intent.EXTRA_TEXT,
-                            "Check out my Zakat Gold Calculator App:\nhttps://github.com/yourusername/zakat-gold-calculator"
+                            "Check out my Zakat Gold Calculator App:\nhttps://github.com/abatrisyia22-dotcom/ZakatGoldCalculator"
                         )
                         startActivity(Intent.createChooser(shareIntent, "Share App"))
                         true
